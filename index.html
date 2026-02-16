@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>🍅 Pomodoro Timer</h1>
+
+      <section class="mode-switch" aria-label="Режим таймера">
+        <button class="mode-btn active" data-mode="work">Работа</button>
+        <button class="mode-btn" data-mode="short">Короткий перерыв</button>
+        <button class="mode-btn" data-mode="long">Длинный перерыв</button>
+      </section>
+
+      <p id="status">Режим: Работа</p>
+      <p id="timer" aria-live="polite">25:00</p>
+
+      <section class="controls">
+        <button id="startPauseBtn">Старт</button>
+        <button id="resetBtn" class="secondary">Сброс</button>
+      </section>
+
+      <section class="tips">
+        <h2>С чего начать?</h2>
+        <ol>
+          <li>Выбери одну задачу на 25 минут.</li>
+          <li>Нажми «Старт» и работай без отвлечений.</li>
+          <li>После сигнала сделай короткий перерыв.</li>
+          <li>После 4 циклов — длинный перерыв.</li>
+        </ol>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
